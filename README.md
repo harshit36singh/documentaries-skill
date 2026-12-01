@@ -14,4 +14,15 @@ Output lands in `videos/<slug>/`: `final.mp4`, `thumbnail.jpg`, `seo.md`, `plan.
 
 Manual run: `python story-video/scripts/run.py videos/<slug>/plan.json` (`--no-voice` to skip TTS).
 
+## Example output
+From *Did Feminism Kill Korea's Birth Rate?* (8 min), made with this pipeline:
+
+![Frames from an example documentary](assets/preview.jpg)
+
+Generated thumbnail:
+
+<img src="assets/thumbnail.jpg" width="560" alt="Example thumbnail">
+
+Shot types: title and chapter cards, character scenes (modern and sepia history), animated line and bar charts over photos, pop-in fact tags, source credit on every fact, burnt-in subtitles.
+
 Characters and backgrounds are original. Never commit your API key.
