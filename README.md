@@ -26,3 +26,17 @@ Generated thumbnail:
 Shot types: title and chapter cards, character scenes (modern and sepia history), animated line and bar charts over photos, pop-in fact tags, source credit on every fact, burnt-in subtitles.
 
 Characters and backgrounds are original. Never commit your API key.
+
+---
+
+# anime-shorts-prompts
+
+A second skill in this repo. It writes copy-paste Google Flow (Veo 3) prompt packs for anime, pop-culture and story YouTube Shorts and image carousels: 8-second clip prompts with matching transitions, plus title, description, tags, pinned comment and a thumbnail prompt.
+
+## Setup
+Copy the `anime-shorts-prompts` folder to `~/.claude/skills/anime-shorts-prompts` (Windows: `C:\Users\<you>\.claude\skills\anime-shorts-prompts`). No API keys or installs needed; it only writes prompts.
+
+## Use
+In Claude: `make a Naruto facts short`, `One Piece vs Naruto similarities short`, or `darkest things Madara has done carousel`.
+
+Includes five reusable style blocks (Vox paper collage, colored-pencil diary, soft cinematic anime, dark cinematic anime, gritty red comic carousel) and fixes for Flow's common blocks (real people, minors, anime IP, garbled on-screen text).
